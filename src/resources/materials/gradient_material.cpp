@@ -1,7 +1,6 @@
 #include "gradient_material.h"
 
 #include "godot_cpp/classes/global_constants.hpp"
-#include "godot_cpp/classes/gradient.hpp"
 #include "godot_cpp/core/error_macros.hpp"
 #include "godot_cpp/core/object.hpp"
 #include "godot_cpp/core/property_info.hpp"
