@@ -1,0 +1,23 @@
+{
+  "enabled_classes": [
+    "Object",
+    "RefCounted",
+    "Resource",
+
+    "Texture2D",
+
+    "GDScript",
+    "RandomNumberGenerator",
+    "PackedScene",
+
+    "Engine",
+    "OS",
+    "ProjectSettings",
+    "ResourceLoader",
+    "ResourceUID",
+    "EditorInterface",
+
+    "Node",
+    "Control"
+  ]
+}
